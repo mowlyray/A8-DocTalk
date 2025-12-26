@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+footer a.active {
+    border-bottom: 2px solid black;
+    color: black;
+    font-weight: bold;
+  }

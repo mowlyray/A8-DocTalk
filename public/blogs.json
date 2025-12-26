@@ -1,0 +1,32 @@
+[
+    {
+       "id":1,
+       "question":"What is useState and how does it work in React?", 
+       "ans":"useState hook is a function that allows you to add state to a functional component",
+       "time":"2023-11-12"
+    },
+    {
+        "id":2,
+        "question":" What is the purpose of useEffect in React?", 
+        "ans":"The useEffect in ReactJS is used to handle the side effects such as fetching data and updating DOM.",
+         "time":"2024-05-17"
+     },
+     {
+        "id":3,
+        "question":"What is a custom hook in React and when should you use one?", 
+        "ans":"Custom Hooks are a mechanism to reuse stateful logic such as setting up a subscription and remembering the current value",
+         "time":"2023-11-08"
+     },
+     {
+        "id":4,
+        "question":"Difference between controlled and uncontrolled components? Which one is better?", 
+        "ans":"Controlled components are predictable since the component manages the state of the form elements. ",
+         "time":"2024-09-12"
+     },
+     {
+        "id":5,
+        "question":"Tell us something about useFormStatus()", 
+        "ans":"useFormStatus is a Hook that gives you status information of the last form submission.",
+         "time":"2023-10-03"
+     }
+]

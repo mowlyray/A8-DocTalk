@@ -1,0 +1,5 @@
+export const Loader = () => (
+    <div className="flex items-center justify-center h-screen">
+     <span className="loading loading-bars loading-md"></span>
+    </div>
+  );
